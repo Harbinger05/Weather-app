@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="shortcut icon" href="favicon/weather.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="weather-app">
+        <section class="weather-app__header">
+            <img class="header__logo" src="images/logo.svg" alt="weather-logo">
+
+            <div class="units-wrapper">
+                <button class="header__units-btn"><img src="images/icon-units.svg" alt="icon-units">Units <img
+                        src="images/icon-dropdown.svg" alt="icon-dropdown"></button>
+
+                <div class="unit__drop-down">
+                    <button class="unit__switch-btn">Switch to imperial</button>
+
+                    <div class="unit__temp">
+                        <p class="temp__heading">Temperature</p>
+                        <p class="unit__unit unit-temp-c">Celsius (°C)</p>
+                        <p class="unit__unit unit-temp-f">Fahrenheit (°F)</p>
+                    </div>
+
+                    <div class="unit__line"></div>
+
+                    <div class="unit__wind">
+                        <p class="temp__heading">Wind Speed</p>
+                        <p class="unit__unit unit-wind-kmh">Km/h</p>
+                        <p class="unit__unit unit-wind-mph">mph</p>
+                    </div>
+
+                    <div class="unit__line"></div>
+
+                    <div class="unit__rain">
+                        <p class="temp__heading">Precipitation</p>
+                        <p class="unit__unit unit-rain-mm">Millimeters (mm)</p>
+                        <p class="unit__unit unit-rain-in">Inches (in)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <h1 class="weather-app__main-heading">How's the sky looking today?</h1>
+
+        <section class="weather-app__input">
+            <div class="input__icon-bar">
+                <img class="input__search-icon" src="images/icon-search.svg" alt="icon-search">
+                <input class="input__search" id="search" type="text" placeholder="Search for a Place...">
+            </div>
+            <button class="input__btn">Search</button>
+        </section>
+
+        <div class="grid-cont">
+            <div class="left-section">
+                <section class="weather-app__weather-today">
+                    <div class="weather-today__country-date">
+                        <h1 class="country__info">Berlin, Germany</h1>
+                        <p class="date__info">Tuesday, Aug 5, 2025</p>
+                    </div>
+
+                    <div class="weather-today__temp">
+                        <img class="temp__logo" src="images/icon-sunny.webp" alt="icon-sunny">
+                        <h1 class="temp__temp">68°</h1>
+                    </div>
+                </section>
+
+                <section class="weather-stats">
+                    <div class="weather-stats__item">
+                        <p class="weather-stats__label">Feels Like</p>
+                        <p class="weather-stats__value feels-like">64°</p>
+                    </div>
+
+                    <div class="weather-stats__item">
+                        <p class="weather-stats__label">Humidity</p>
+                        <p class="weather-stats__value humidity">46%</p>
+                    </div>
+
+                    <div class="weather-stats__item">
+                        <p class="weather-stats__label">Wind</p>
+                        <p class="weather-stats__value wind">9 mph</p>
+                    </div>
+
+                    <div class="weather-stats__item">
+                        <p class="weather-stats__label">Precipitation</p>
+                        <p class="weather-stats__value rain">0 in</p>
+                    </div>
+                </section>
+
+                <section class="daily-forecast">
+                    <h2 class="daily-forecast__title">Daily Forecast</h2>
+
+                    <div class="daily-forecast__list">
+                        <div class="daily-forecast__item">
+                            <p class="day">Tue</p>
+                            <img src="images/icon-rain.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">68°</p>
+                                <p class="temp temp-min --gray-color">57°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Wed</p>
+                            <img src="images/icon-drizzle.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">70°</p>
+                                <p class="temp temp-min --gray-color">59°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Thu</p>
+                            <img src="images/icon-sunny.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">75°</p>
+                                <p class="temp --gray-color temp-min">57°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Fri</p>
+                            <img src="images/icon-partly-cloudy.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">77°</p>
+                                <p class="temp temp-min --gray-color">55°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Sat</p>
+                            <img src="images/icon-storm.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">70°</p>
+                                <p class="temp temp-min --gray-color">59°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Sun</p>
+                            <img src="images/icon-snow.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">77°</p>
+                                <p class="temp temp-min --gray-color">61°</p>
+                            </div>
+                        </div>
+
+                        <div class="daily-forecast__item">
+                            <p class="day">Mon</p>
+                            <img src="images/icon-fog.webp" alt="weather-icon">
+
+                            <div class="temps">
+                                <p class="temp temp-max">75°</p>
+                                <p class="temp temp-min --gray-color">59°</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-section">
+                <section class="hourly-forecast">
+                    <div class="forecast__title-day">
+                        <h2 class="hourly-forecast__title">Hourly Forecast</h2>
+                        <button class="hourly-forecast__day-btn">Tuesday <img src="images/icon-dropdown.svg"
+                                alt="icon-dropdown"></button>
+                    </div>
+
+                    <div class="hourly-forecast__list">
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-overcast.webp" alt="weather-icon">
+                                <p class="hour-time">3 PM</p>
+                            </div>
+
+                            <p class="hour-temp">68°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-partly-cloudy.webp" alt="weather-icon">
+                                <p class="hour-time">4 PM</p>
+                            </div>
+
+                            <p class="hour-temp">68°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-sunny.webp" alt="weather-icon">
+                                <p class="hour-time">5 PM</p>
+                            </div>
+
+                            <p class="hour-temp">68°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-overcast.webp" alt="weather-icon">
+                                <p class="hour-time">6 PM</p>
+                            </div>
+
+                            <p class="hour-temp">66°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-drizzle.webp" alt="weather-icon">
+                                <p class="hour-time">7 PM</p>
+                            </div>
+
+                            <p class="hour-temp">66°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-fog.webp" alt="weather-icon">
+                                <p class="hour-time">8 PM</p>
+                            </div>
+
+                            <p class="hour-temp">64°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-snow.webp" alt="weather-icon">
+                                <p class="hour-time">9 PM</p>
+                            </div>
+
+                            <p class="hour-temp">63°</p>
+                        </div>
+
+                        <div class="hourly-forecast__item">
+                            <div class="hourly-forecast__icon-hour">
+                                <img src="images/icon-overcast.webp" alt="weather-icon">
+                                <p class="hour-time">10 PM</p>
+                            </div>
+
+                            <p class="hour-temp">63°</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
